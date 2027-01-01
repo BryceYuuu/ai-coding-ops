@@ -36,7 +36,7 @@ The smoke suite validates shell syntax, CLI `--help` output, secret-scanner true
 - Anthropic Claude Code Memory & `CLAUDE.md` (recommended **<200 lines**, auto memory ~**200 lines / 25 KB**): https://code.claude.com/docs/en/memory · https://academy.claude.com/courses/claude-code-101/the-claude-md-file
 - Chrome for Developers Headless mode (`--headless=new`): https://developer.chrome.com/docs/automation-and-testing/headless
 - Chromium User Data Directory (`docs/user_data_dir.md`): https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md
-- OpenAI Crawlers (`OAI-SearchBot` vs `GPTBot`): https://developers.openai.com/api/docs/bots
+- OpenAI Crawlers (`OAI-SearchBot / Baiduspider / Bytespider / YisouSpider` vs `GPTBot`): https://developers.openai.com/api/docs/bots
 - Next.js App Router `generateMetadata` & `alternates.canonical`: https://nextjs.org/docs/app/api-reference/functions/generate-metadata
 
 ---

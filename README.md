@@ -12,7 +12,7 @@
 | :--- | :--- | :--- |
 | `scripts/chrome-headless-safe.sh` | 根治 macOS / Linux 下无头 Chrome 省略 `--user-data-dir` 导致的数十 GB `scoped_dir*` 缓存泄漏与孤儿进程 | `./scripts/chrome-headless-safe.sh --dump-dom "https://example.com"` |
 | `scripts/audit-chrome-headless-leak.sh` | 只读扫描本机 `Chrome-headless` 残留目录体积与未退出无头进程（不自动删文件） | `./scripts/audit-chrome-headless-leak.sh` |
-| `scripts/check-site-geo.py` | 一键审计站点的 `noindex`、`robots.txt`（拆分 AI 搜索爬虫与训练爬虫）、`sitemap.xml`、子页 `canonical` 继承污染（如 Next.js App Router 根 `layout.tsx` 误设 `/`）及 JSON-LD `GeoCoordinates` 经纬度合法区间 | `python3 scripts/check-site-geo.py https://example.com /about` |
+| `scripts/check-site-geo.py` | 一键审计站点的 `noindex`、`robots.txt`（拆分海外 AI 搜索爬虫、国内搜索/大模型爬虫 `Baiduspider`/`Bytespider`/`YisouSpider`/`Sogou`/`360Spider` 与训练爬虫）、`sitemap.xml`、子页 `canonical` 继承污染（如 Next.js App Router 根 `layout.tsx` 误设 `/`）及 JSON-LD `GeoCoordinates` 经纬度合法区间 | `python3 scripts/check-site-geo.py https://example.com /about` |
 | `scripts/check-secrets.py` | 在提交或同步 Markdown 记忆库 / 历史日志前扫描常见 API Key / Token / 私钥泄露 | `python3 scripts/check-secrets.py ./templates` |
 | `templates/AGENTS.md` / `templates/CLAUDE.md` | 对齐官方文档体积上限的全局规则最小模板 | 复制到 `~/.codex/AGENTS.md` 或 `~/.claude/CLAUDE.md` |
 | `templates/obsidian-memory-vault/` | 指针式按需加载 Obsidian 跨项目记忆库起步骨架（50 行内最小入口，禁止整库加载） | 直接复制作为你的本地记忆库根目录 |

@@ -5,7 +5,8 @@ Zero-dependency CLI audit for indie web sites covering real SEO & AI search
 crawlability traps:
   1. Accidental noindex in HTTP X-Robots-Tag or HTML <meta name="robots">
   2. robots.txt retrieval bots (OAI-SearchBot, PerplexityBot, Claude-SearchBot,
-     Googlebot, Bingbot) vs training bots (GPTBot, ClaudeBot, CCBot)
+     Googlebot, Bingbot), China crawlers (Baiduspider, Bytespider, YisouSpider,
+     Sogou web spider, 360Spider), vs training bots (GPTBot, ClaudeBot, CCBot)
   3. sitemap.xml HTTP status & URL count
   4. Subpage <link rel="canonical"> inheritance trap (e.g. Next.js RootLayout
      setting alternates.canonical = '/')
@@ -31,6 +32,7 @@ import urllib.request
 
 
 RETRIEVAL_BOTS = ["OAI-SearchBot", "PerplexityBot", "Claude-SearchBot", "Googlebot", "Bingbot"]
+CHINA_BOTS = ["Baiduspider", "Bytespider", "YisouSpider", "Sogou web spider", "360Spider"]
 TRAINING_BOTS = ["GPTBot", "ClaudeBot", "CCBot"]
 
 
@@ -194,6 +196,9 @@ def main():
                 print(f"    - {b}: {st}")
                 if "DISALLOWED" in st:
                     total_issues.append(f"Retrieval bot {b} is disallowed on /")
+            print("  China search & domestic AI crawlers (informational):")
+            for b in CHINA_BOTS:
+                print(f"    - {b}: {bot_blocked_root(rules, b)}")
             print("  Training bots:")
             for b in TRAINING_BOTS:
                 print(f"    - {b}: {bot_blocked_root(rules, b)}")
