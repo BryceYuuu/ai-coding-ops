@@ -55,3 +55,11 @@ MIT License. See [LICENSE](LICENSE).
 ## Author
 
 Created by **Bryce Yu (野生Bryce)** · [GitHub](https://github.com/BryceYuuu) · [YouTube](https://www.youtube.com/@humanpatch3) · [X](https://x.com/humanpatch_) · [Threads](https://www.threads.com/@bryceyzy) · [Dev.to](https://dev.to/humanpatch)
+
+## English Engineering Reference Guides (Included)
+
+- [2026–2027 Engineering GEO Checklist: Crawlability, Next.js Canonicals, Bot Splitting & JSON-LD](docs/en/ai-search-geo-checklist.md)
+- [Diagnosing and Fixing 30GB+ macOS Headless Chrome (`--headless=new`) Disk Leaks](docs/en/macos-headless-chrome-31gb-leak.md)
+
+---
+
