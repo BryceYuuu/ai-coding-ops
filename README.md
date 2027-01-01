@@ -45,6 +45,13 @@ chmod +x scripts/*.sh scripts/*.py tests/smoke.sh
 
 ---
 
+## 中文深度技术排查手册（仓库内置）
+
+- [2026–2027 国内外主流 AI 搜索引擎爬虫与工程化 GEO 排查手册](docs/china-ai-search-geo-playbook.md)
+- [macOS 无头 Chrome（`--headless=new`）数十 GB 磁盘泄漏排查与根治手册](docs/macos-headless-chrome-troubleshooting.md)
+
+---
+
 ## 配套详细实测复盘
 
 - 中文长文：[同时用 Codex 和 Claude Code 写了 20 多个项目后，我靠一套 Obsidian 架构和 5 行脚本解决了记忆乱套与 31GB 磁盘泄漏](https://zhuanlan.zhihu.com/p/2120939974124106565)（知乎专栏）
