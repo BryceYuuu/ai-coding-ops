@@ -37,7 +37,7 @@ def extract_urls(path: str) -> list[tuple[str, int, str]]:
             if in_fence:
                 continue
             for m in URL_RE.finditer(line):
-                url = m.group(0).rstrip(".,;:!?`*_")
+                url = m.group(0).rstrip(".,;:!?`*")
                 if any(h in url.lower() for h in SKIP_HOSTS):
                     continue
                 found.append((path, lineno, url))
