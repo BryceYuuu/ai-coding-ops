@@ -13,6 +13,7 @@ Zero-dependency operational scripts and minimal cross-agent memory templates for
 | `scripts/chrome-headless-safe.sh` | Wraps `--headless=new` Chrome/Chromium with `mktemp -d` + `trap` cleanup to prevent orphaned `scoped_dir*` disk leaks and zombie processes | `./scripts/chrome-headless-safe.sh --dump-dom "https://example.com"` |
 | `scripts/audit-chrome-headless-leak.sh` | Read-only check of macOS/Linux headless Chrome cache footprint and active headless processes | `./scripts/audit-chrome-headless-leak.sh` |
 | `scripts/check-site-geo.py` | Audits `X-Robots-Tag` / `<meta name="robots">`, `robots.txt` retrieval vs training bots, `sitemap.xml`, subpage `<link rel="canonical">` inheritance, and `GeoCoordinates` lat/lng bounds | `python3 scripts/check-site-geo.py https://example.com /about` |
+| `scripts/check-links.py` | Zero-dependency concurrent Markdown dead-link checker for curated knowledge repos (skips code fences, HEAD-to-GET fallback) | `python3 scripts/check-links.py README.en.md docs/` |
 | `scripts/check-secrets.py` | Scans Markdown memory vaults and logs for common API key / token / private key patterns before committing | `python3 scripts/check-secrets.py ./templates` |
 | `templates/AGENTS.md` & `templates/CLAUDE.md` | Concise global instruction templates sized safely below documented CLI caps | Copy into `~/.codex/AGENTS.md` / `~/.claude/CLAUDE.md` |
 | `templates/obsidian-memory-vault/` | Pointer-first Obsidian starter structure (<50-line entrypoint, no bulk archive loading) | Copy as your local cross-project memory root |
